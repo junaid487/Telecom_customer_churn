@@ -90,7 +90,7 @@ The dataset used is the **Telecom Customer Churn Dataset**, a commonly used real
 
 
 
-### 1️⃣ Data Preprocessing
+### 1 Data Preprocessing
 
 - Converted incorrect data types
 
@@ -104,7 +104,7 @@ The dataset used is the **Telecom Customer Churn Dataset**, a commonly used real
 
 
 
-### 2️⃣ Exploratory Data Analysis (EDA)
+### 2️ Exploratory Data Analysis (EDA)
 
 - Analyzed churn distribution
 
@@ -116,7 +116,7 @@ The dataset used is the **Telecom Customer Churn Dataset**, a commonly used real
 
 
 
-### 3️⃣ Model Building
+### 3️ Model Building
 
 The following machine learning models were implemented:
 
@@ -128,7 +128,7 @@ The following machine learning models were implemented:
 
 
 
-### 4️⃣ Model Evaluation
+### 4 Model Evaluation
 
 Models were evaluated using:
 
